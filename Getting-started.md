@@ -58,6 +58,15 @@ can be used to encode the password:
 
 ## Execute individual SAS commands from Powershell
 
+The Write-SAS 
+```
+# send a single command to SAS
+PS> "%put &syshostname;" | write-sas
+1          %put &syshostname;
+odaws01-euw1
+```
+
+
 ## Running SAS programs
 
 ## Interactive SAS
