@@ -12,7 +12,7 @@ Import-Module platyPS
 ```
 # powerSAS module must already be imported in the session
 cd path\to\powerSAS
-Import-Module powerSAS
+Import-Module .\powerSAS
 New-MarkdownHelp -Module powerSAS -OutputFolder .\docs
 ```
 - Edit markdown files in .\docs folder and populate {{ ... }} placeholders with missed help content.
@@ -24,7 +24,7 @@ New-ExternalHelp .\docs -OutputPath en-US\
 - when module code changes, update markdown help with:
 ```
 cd \path\to\powerSAS
-Import-Module powerSAS -Force
+Import-Module .\powerSAS -Force
 Update-MarkdownHelp .\docs
 New-ExternalHelp .\docs -OutputPath en-US\
 ```
