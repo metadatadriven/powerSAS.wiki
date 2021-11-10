@@ -28,3 +28,4 @@ Import-Module .\powerSAS -Force
 Update-MarkdownHelp .\docs
 New-ExternalHelp .\docs -OutputPath en-US\
 ```
+Once documentation is updated then `git add` and commit the changes
