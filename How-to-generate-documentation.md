@@ -1,6 +1,8 @@
-## How to generate markdown docs from PS module help comments
+# How to generate markdown docs from PS module help comments
 
 The help documentation is generated using the [PlatyPS](https://github.com/PowerShell/platyPS) module
+
+## First-time (once only) creation of docs
 
 - Install platyPS module from the PowerShell Gallery:
 ```
@@ -21,7 +23,9 @@ New-MarkdownHelp -Module powerSAS -OutputFolder .\docs
 New-ExternalHelp .\docs -OutputPath en-US\
 ```
 
-- when module code changes, update markdown help with:
+## Update existing documentation
+
+When module code changes, update markdown help with:
 ```
 cd \path\to\powerSAS
 Import-Module .\powerSAS -Force
