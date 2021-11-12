@@ -30,6 +30,6 @@ When module code changes, update markdown help with:
 cd \path\to\powerSAS
 Import-Module .\powerSAS -Force
 Update-MarkdownHelp .\docs
-New-ExternalHelp .\docs -OutputPath en-US\
+New-ExternalHelp .\docs -OutputPath en-US\ -Force
 ```
 Once documentation is updated then `git add` and commit the changes
